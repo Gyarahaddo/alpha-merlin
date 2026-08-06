@@ -43,7 +43,8 @@ class JsonLogger:
         return _LEVELS[level] >= self.level
 
     def _timestamp(self) -> str:
-        return datetime.now(timezone.utc).isoformat(timespec="milliseconds")
+        return datetime.now(
+            timezone.utc).isoformat(timespec="milliseconds")
 
     def _emit(
         self,
